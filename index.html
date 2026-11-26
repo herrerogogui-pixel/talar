@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Talar Automóviles | Autos usados en Mendiolaza, Córdoba</title>
+<meta name="description" content="Autos usados revisados en Mendiolaza, Córdoba. Financiación en cuotas fijas, permuta y consignación. Av. Martín Tissera 663.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="Talar Automóviles · Mendiolaza, Córdoba">
+<meta property="og:description" content="Autos usados revisados. Financiación en cuotas fijas, permuta y consignación.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rffqxbwrdjkgmmdqmmtj.supabase.co/storage/v1/object/public/fotos/web/frente-talar.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23fff'%3ET%3C/text%3E%3Ccircle cx='50' cy='44' r='5' fill='%23e61a1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0a0a0b; --panel: #121214; --line: #26262a; --text: #f4f4f5; --muted: #a1a1aa; --soft: #71717a; --red: #e61a1a; --red2: #c41414; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  h1, h2, h3, .tight { font-family: 'Inter Tight', Inter, sans-serif; }
+  h2 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 800; margin: 10px 0 0; letter-spacing: -.01em; text-transform: uppercase; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 26px; font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: background .15s, border-color .15s; min-height: 48px; }
+  .btn-red { background: var(--red); color: #fff; } .btn-red:hover { background: var(--red2); }
+  .btn-line { border-color: #3f3f46; color: #fff; background: rgba(0,0,0,.35); } .btn-line:hover { border-color: #fff; }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* header */
+  header.top { position: sticky; top: 0; z-index: 30; background: rgba(10,10,11,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .logo { text-decoration: none; display: flex; align-items: baseline; gap: 12px; white-space: nowrap; }
+  .logo b { font-family: 'Inter Tight'; font-weight: 900; font-size: 22px; letter-spacing: .04em; }
+  .logo b i { color: var(--red); font-style: normal; }
+  .logo span { font-size: 10px; letter-spacing: .38em; color: var(--muted); }
+  nav.menu { display: flex; gap: 28px; font-size: 14px; }
+  nav.menu a { text-decoration: none; color: #d4d4d8; } nav.menu a:hover, nav.menu a.on { color: #fff; }
+  .burger { display: none; background: none; border: 1px solid #3f3f46; color: #fff; width: 44px; height: 44px; cursor: pointer; }
+  @media (max-width: 900px) {
+    nav.menu { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--bg); flex-direction: column; gap: 0; border-bottom: 1px solid var(--line); }
+    nav.menu.open { display: flex; }
+    nav.menu a { padding: 16px 24px; border-top: 1px solid var(--line); }
+    .burger { display: inline-flex; align-items: center; justify-content: center; }
+    header.top .btn-red { display: none; }
+  }
+
+  /* hero */
+  .hero { position: relative; min-height: min(86vh, 760px); display: flex; align-items: center; overflow: hidden; }
+  .hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,11,.92) 0%, rgba(10,10,11,.7) 45%, rgba(10,10,11,.35) 100%), linear-gradient(0deg, rgba(10,10,11,1) 0%, rgba(10,10,11,0) 30%); }
+  .hero .wrap { position: relative; z-index: 1; width: 100%; padding-top: 60px; padding-bottom: 60px; }
+  .hero h1 { font-size: clamp(44px, 8vw, 92px); font-weight: 900; line-height: .95; margin: 18px 0 18px; letter-spacing: -.02em; }
+  .hero h1 em { font-style: normal; color: var(--red); }
+  .hero p.addr { font-size: 18px; color: #d4d4d8; margin: 0 0 34px; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); margin-top: 56px; max-width: 760px; }
+  .stats div { padding: 20px 20px 0 0; }
+  .stats b { display: block; font-family: 'Inter Tight'; font-size: clamp(26px, 4vw, 36px); font-weight: 800; }
+  .stats span { font-size: 11px; letter-spacing: .18em; color: var(--muted); text-transform: uppercase; }
+
+  section.block { padding: 90px 0; border-top: 1px solid var(--line); }
+  .head-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; }
+
+  /* buscador */
+  .search { background: var(--panel); border: 1px solid var(--line); padding: 20px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 12px; }
+  .search input, .search select, .filters input, .filters select { background: #0d0d0f; border: 1px solid #2f2f35; color: #fff; padding: 14px 14px; font-size: 15px; font-family: inherit; width: 100%; border-radius: 0; min-height: 48px; }
+  .search input::placeholder, .filters input::placeholder { color: #71717a; }
+  @media (max-width: 900px) { .search { grid-template-columns: 1fr 1fr; } .search input { grid-column: 1 / -1; } .search .btn { grid-column: 1 / -1; } }
+
+  /* cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .car { background: var(--panel); border: 1px solid var(--line); text-decoration: none; display: flex; flex-direction: column; transition: border-color .15s, transform .15s; }
+  .car:hover { border-color: #52525b; transform: translateY(-2px); }
+  .car .ph { aspect-ratio: 4 / 3; background: #1c1c20; position: relative; overflow: hidden; }
+  .car .ph img { width: 100%; height: 100%; object-fit: cover; }
+  .car .ph .none { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #52525b; font-size: 12px; letter-spacing: .2em; }
+  .badge { position: absolute; top: 12px; left: 12px; font-size: 10px; letter-spacing: .18em; font-weight: 700; padding: 6px 10px; text-transform: uppercase; }
+  .badge.res { background: #facc15; color: #111; }
+  .car .bd { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .car .brand { font-size: 11px; letter-spacing: .2em; color: var(--muted); text-transform: uppercase; }
+  .car h3 { margin: 0; font-size: 20px; font-weight: 800; text-transform: uppercase; line-height: 1.15; }
+  .car .specs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .car .price { font-family: 'Inter Tight'; font-size: 26px; font-weight: 800; margin-top: auto; padding-top: 12px; }
+  .car .fin { font-size: 13px; color: #d4d4d8; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 6px; }
+  .car .fin b { color: #fff; }
+
+  /* features */
+  .feat { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .feat div { background: var(--bg); padding: 32px 26px; }
+  .feat h3 { font-size: 18px; margin: 18px 0 8px; font-weight: 700; }
+  .feat p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+  .feat svg { width: 28px; height: 28px; color: var(--red); }
+  @media (max-width: 900px) { .feat { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .feat { grid-template-columns: 1fr; } }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  @media (max-width: 900px) { .two { grid-template-columns: 1fr; gap: 36px; } }
+  .lead { color: #d4d4d8; font-size: 17px; line-height: 1.65; margin: 18px 0 28px; }
+  .rows div { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .rows div:first-child { border-top: 1px solid var(--line); }
+  .rows span { color: var(--muted); } .rows b { font-family: 'Inter Tight'; font-size: 20px; }
+  .steps { counter-reset: s; display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .steps div { background: var(--bg); padding: 22px 24px; display: flex; gap: 20px; align-items: baseline; }
+  .steps div::before { counter-increment: s; content: '0' counter(s); font-family: 'Inter Tight'; font-weight: 800; color: var(--red); font-size: 20px; }
+  .steps p { margin: 0; color: #d4d4d8; line-height: 1.5; }
+  .contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .contact-grid > div { background: var(--bg); padding: 30px 26px; }
+  .contact-grid h3 { font-size: 12px; letter-spacing: .2em; color: var(--muted); margin: 0 0 14px; font-weight: 600; text-transform: uppercase; font-family: Inter; }
+  .contact-grid p { margin: 0 0 8px; font-size: 17px; line-height: 1.5; }
+  .contact-grid a { text-decoration: none; } .contact-grid a:hover { color: var(--red); }
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+  footer { border-top: 1px solid var(--line); padding: 40px 0 120px; color: var(--soft); font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+  /* catálogo */
+  .page-head { padding: 56px 0 28px; }
+  .page-head h1 { font-size: clamp(40px, 7vw, 72px); font-weight: 900; margin: 8px 0 0; text-transform: uppercase; }
+  .filters { background: var(--panel); border: 1px solid var(--line); padding: 16px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+  @media (max-width: 900px) { .filters { grid-template-columns: 1fr 1fr; } .filters input { grid-column: 1 / -1; } }
+  .count { font-size: 12px; letter-spacing: .2em; color: var(--muted); margin: 0 0 18px; text-transform: uppercase; }
+  .empty { padding: 60px 20px; text-align: center; color: var(--muted); border: 1px dashed var(--line); }
+
+  /* ficha */
+  .back { display: inline-flex; gap: 8px; align-items: center; color: var(--muted); text-decoration: none; font-size: 14px; margin: 28px 0 18px; } .back:hover { color: #fff; }
+  .det { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; padding-bottom: 80px; }
+  @media (max-width: 900px) { .det { grid-template-columns: 1fr; gap: 24px; } }
+  .gal .main { aspect-ratio: 4 / 3; background: #1c1c20; position: relative; overflow: hidden; }
+  .gal .main img { width: 100%; height: 100%; object-fit: cover; }
+  .gal .nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,.55); color: #fff; border: none; width: 48px; height: 48px; font-size: 26px; cursor: pointer; }
+  .gal .prev { left: 10px; } .gal .next { right: 10px; }
+  .gal .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 8px; margin-top: 8px; }
+  .gal .thumbs button { padding: 0; border: 2px solid transparent; background: none; cursor: pointer; aspect-ratio: 4 / 3; overflow: hidden; }
+  .gal .thumbs button.on { border-color: var(--red); }
+  .gal .thumbs img { width: 100%; height: 100%; object-fit: cover; }
+  .info h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 900; margin: 6px 0 4px; text-transform: uppercase; line-height: 1.05; }
+  .info .ver { color: var(--muted); font-size: 17px; }
+  .info .bigprice { font-family: 'Inter Tight'; font-size: 40px; font-weight: 800; margin: 22px 0 4px; }
+  .spec { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 22px 0; }
+  .spec div { background: var(--bg); padding: 14px 16px; }
+  .spec span { display: block; font-size: 11px; letter-spacing: .18em; color: var(--soft); text-transform: uppercase; margin-bottom: 4px; }
+  .finbox { border: 1px solid var(--line); background: var(--panel); padding: 22px; margin: 22px 0; }
+  .finbox .ent { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  .finbox .ent b { font-family: 'Inter Tight'; font-size: 30px; }
+  .finbox .q { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .finbox .q:last-of-type { border-bottom: none; }
+  .finbox .q b { font-family: 'Inter Tight'; font-size: 20px; }
+  .finbox small { color: var(--soft); display: block; margin-top: 10px; line-height: 1.5; }
+  .notes { color: #d4d4d8; line-height: 1.6; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  /* whatsapp flotante */
+  .wa-float { position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 40; background: #25d366; color: #fff; border-radius: 999px; padding: 14px 20px; display: flex; gap: 10px; align-items: center; text-decoration: none; font-weight: 700; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .wa-float svg { width: 22px; height: 22px; }
+  @media (max-width: 560px) { .wa-float span { display: none; } .wa-float { padding: 14px; } }
+  .skel { background: linear-gradient(90deg, #17171a 0%, #202024 50%, #17171a 100%); background-size: 200% 100%; animation: sk 1.2s infinite; min-height: 360px; border: 1px solid var(--line); }
+  @keyframes sk { to { background-position: -200% 0; } }
+  @media (prefers-reduced-motion: reduce) { .skel { animation: none; } .car { transition: none; } }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="Talar Automóviles, inicio"><b>TALAR<i>.</i></b><span>AUTOMÓVILES</span></a>
+    <nav class="menu" id="menu">
+      <a href="#/">Inicio</a>
+      <a href="#/catalogo">Catálogo</a>
+      <a href="#/financiacion">Financiación</a>
+      <a href="#/vender">Vender mi auto</a>
+      <a href="#/contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-red wa-link" target="_blank" rel="noopener" data-msg="Hola! Quería hacer una consulta.">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year"></span> Talar Automóviles · Av. Martín Tissera 663, Mendiolaza, Córdoba</div>
+    <div>Lunes a viernes 9:30 a 18 h · Sábados 10 a 13 h · <a href="https://www.instagram.com/talar.automoviles" target="_blank" rel="noopener">@talar.automoviles</a></div>
+  </div>
+</footer>
+
+<a class="wa-float wa-link" target="_blank" rel="noopener" data-msg="Hola! Quería hacer una consulta." aria-label="Consultar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+  <span>Consultar por WhatsApp</span>
+</a>
+
+<script>
+/* ============ CONFIGURACIÓN ============ */
+const SITE = {
+  whatsapp: '5493514594150',            // WhatsApp principal (botones)
+  telefonos: ['351 459-4150', '351 307-0754'],
+  direccion: 'Av. Martín Tissera 663, Mendiolaza, Córdoba',
+  mapa: 'https://www.google.com/maps/dir/?api=1&destination=Av.+Mart%C3%ADn+Tissera+663,+Mendiolaza,+C%C3%B3rdoba',
+  instagram: 'https://www.instagram.com/talar.automoviles',
+  supabase: 'https://rffqxbwrdjkgmmdqmmtj.supabase.co',
+  anon: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJmZnF4YndyZGprZ21tZHFtbXRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1NDk4NTEsImV4cCI6MjExMTEyNTg1MX0.IzVF_A1_WPTYDVJBr_bdvoIjJAWEZGA784uMwuWrqJ8',
+  fotoFrente: 'web/frente-talar.jpg'
+};
+
+/* ============ DATOS ============ */
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const photo = p => `${SITE.supabase}/storage/v1/object/public/fotos/${p.split('/').map(encodeURIComponent).join('/')}`;
+const money = (v, cur) => (cur === 'USD' ? 'US$ ' : '$ ') + Math.round(Number(v)).toLocaleString('es-AR');
+const kmf = v => Number(v || 0).toLocaleString('es-AR');
+const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const waUrl = msg => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
+const gearShort = g => g === 'Automática' ? 'AT' : 'MT';
+
+let STOCK = [], FIN = null, loaded = false, loadErr = '';
+const FIN_DEFAULT = { actualizado: '2026-11-25', entidades: [
+  { nombre: 'ICBC', tramos: [{ desde: 2013, ltv: 50 }, { desde: 2015, ltv: 60 }, { desde: 2023, ltv: 70 }], coef: { 24: 0.07197, 36: 0.059644, 48: 0.054312 } },
+  { nombre: 'Columbia', tramos: [{ desde: 2014, ltv: 60 }, { desde: 2023, ltv: 70 }], coef: { 24: 0.083181, 36: 0.068786, 48: 0.064171 } },
+  { nombre: 'Finszo', tramos: [{ desde: 2010, ltv: 50 }], coef: { 24: 0.0969 } } ] };
+
+async function load() {
+  try {
+    const r = await fetch(`${SITE.supabase}/rest/v1/rpc/web_stock`, { method: 'POST', headers: { apikey: SITE.anon, Authorization: 'Bearer ' + SITE.anon, 'Content-Type': 'application/json' }, body: '{}' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const rows = await r.json();
+    const cfg = rows.find(x => x.brand === '__CONFIG__');
+    try { FIN = cfg ? JSON.parse(cfg.notes) : null; } catch (e) { FIN = null; }
+    if (!FIN || !Array.isArray(FIN.entidades)) FIN = FIN_DEFAULT;
+    STOCK = rows.filter(x => x.brand !== '__CONFIG__');
+  } catch (e) { loadErr = 'No pudimos cargar el stock. Probá de nuevo en un rato o escribinos por WhatsApp.'; }
+  loaded = true; route();
+}
+
+/* financiación: mismo cálculo que la app */
+function ltvFor(e, y) { let l = 0; for (const t of [...(e.tramos || [])].sort((a, b) => a.desde - b.desde)) if (y >= +t.desde) l = +t.ltv || 0; return l; }
+function finCalc(c) {
+  if (!c || c.currency !== 'ARS' || !(+c.price > 0)) return null;
+  const price = +c.price, opts = [];
+  for (const e of FIN.entidades || []) { const l = ltvFor(e, +c.year); if (l > 0) opts.push({ ltv: l, monto: Math.floor(price * l / 100), coef: e.coef || {} }); }
+  if (!opts.length) return null;
+  const max = Math.max(...opts.map(o => o.monto)), cuotas = {};
+  for (const n of [24, 36, 48]) {
+    const c2 = opts.filter(o => o.monto === max && +o.coef[n] > 0).map(o => Math.round(o.monto * +o.coef[n])).sort((a, b) => a - b);
+    if (c2.length) cuotas[n] = c2[0];
+  }
+  return { entrega: price - max, monto: max, cuotas };
+}
+const lastTerm = f => [48, 36, 24].find(n => f && f.cuotas[n]);
+const finDate = () => (FIN && FIN.actualizado ? FIN.actualizado.split('-').reverse().join('/') : '');
+
+/* ============ VISTAS ============ */
+function card(c) {
+  const f = finCalc(c), n = lastTerm(f), ph = c.photos && c.photos[0];
+  return `<a class="car" href="#/auto/${c.id}">
+    <div class="ph">${ph ? `<img loading="lazy" src="${esc(photo(ph))}" alt="${esc(c.brand + ' ' + c.model + ' ' + c.year)}">` : '<div class="none">FOTO PRÓXIMAMENTE</div>'}
+      ${c.status === 'Reservado' ? '<span class="badge res">Señado</span>' : ''}</div>
+    <div class="bd">
+      <div class="brand">${esc(c.brand)}</div>
+      <h3>${esc(c.model)} ${esc(c.version || '')}</h3>
+      <div class="specs"><span>${esc(c.year)}</span><span>${kmf(c.km)} km</span><span>${esc(c.fuel || '')}</span><span>${gearShort(c.gearbox)}</span></div>
+      <div class="price">${money(c.price, c.currency)}</div>
+      ${f ? `<div class="fin">Entrega <b>${money(f.entrega)}</b>${n ? ` · ${n} cuotas de <b>${money(f.cuotas[n])}</b>` : ''}</div>` : ''}
+    </div></a>`;
+}
+function statusBlock() {
+  if (!loaded) return '<div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>';
+  if (loadErr) return `<div class="empty">${esc(loadErr)}</div>`;
+  return '';
+}
+
+function viewHome() {
+  const avail = STOCK.filter(c => c.status !== 'Reservado');
+  const featured = [...STOCK].filter(c => c.photos && c.photos.length).sort((a, b) => +b.price - +a.price).slice(0, 6);
+  const brands = [...new Set(STOCK.map(c => c.brand))].sort();
+  const cuotas = STOCK.map(c => { const f = finCalc(c); const n = lastTerm(f); return n ? f.cuotas[n] : null; }).filter(Boolean);
+  const desde = cuotas.length ? Math.min(...cuotas) : null;
+  return `
+  <section class="hero">
+    <img class="bg" src="${photo(SITE.fotoFrente)}" alt="Frente del local de Talar Automóviles en Mendiolaza">
+    <div class="wrap">
+      <div class="eyebrow">Mendiolaza · Córdoba</div>
+      <h1>TALAR <em>AUTOMÓVILES</em></h1>
+      <p class="addr">${esc(SITE.direccion)}</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#/catalogo">Ver catálogo →</a>
+        <a class="btn btn-line" target="_blank" rel="noopener" href="${waUrl('Hola! Quería hacer una consulta.')}">Hablar ahora</a>
+      </div>
+      <div class="stats">
+        <div><b>${loaded && !loadErr ? avail.length : '—'}</b><span>Unidades disponibles</span></div>
+        <div><b>48</b><span>Cuotas fijas</span></div>
+        <div><b>Lun a Sáb</b><span>Atención personalizada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:40px;border-top:none">
+    <div class="wrap">
+      <form class="search" id="qform">
+        <input name="q" placeholder="Buscar marca, modelo o versión" aria-label="Buscar">
+        <select name="marca" aria-label="Marca"><option value="">Todas las marcas</option>${brands.map(b => `<option>${esc(b)}</option>`).join('')}</select>
+        <select name="comb" aria-label="Combustible"><option value="">Combustible</option><option>Nafta</option><option>Diésel</option><option>Nafta/GNC</option></select>
+        <select name="max" aria-label="Precio máximo"><option value="">Sin límite</option><option value="12000000">Hasta $ 12.000.000</option><option value="18000000">Hasta $ 18.000.000</option><option value="25000000">Hasta $ 25.000.000</option><option value="35000000">Hasta $ 35.000.000</option></select>
+        <button class="btn btn-red" type="submit">Buscar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="head-row"><div><div class="eyebrow">Stock destacado</div><h2>Las unidades del momento</h2></div><a class="btn btn-line" href="#/catalogo">Ver todo el stock</a></div>
+      ${statusBlock() || `<div class="grid">${featured.map(card).join('')}</div>`}
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="head-row"><div><div class="eyebrow">Por qué elegirnos</div><h2>Comprar usado sin sorpresas</h2></div></div>
+      <div class="feat">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg><h3>Revisados uno por uno</h3><p>Mecánica, tren delantero y electrónica chequeados antes de publicarlos.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><h3>Documentación al día</h3><p>Transferencia y patentamiento resueltos con gestoría propia.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg><h3>Permuta</h3><p>Tomamos tu usado como parte de pago y lo tasamos en el momento.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1"/><path d="M3 10h18M7 15h4"/></svg><h3>Financiación</h3><p>Cuotas fijas en pesos con bancos y financieras, hasta 48 meses.</p></div>
+      </div>
+    </div>
+  </section>
+
+  ${finSection(desde)}
+  ${venderSection()}
+  ${contactoSection()}`;
+}
+
+function finSection(desde) {
+  return `<section class="block" id="financiacion">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">Financiación</div><h2>Comprá en cuotas fijas</h2>
+        <p class="lead">Trabajamos con bancos y financieras para armarte el plan que mejor te sirva: entregás una parte y el resto lo pagás en cuotas fijas en pesos. En cada auto del catálogo ves la entrega mínima y las cuotas.</p>
+        <a class="btn btn-red" target="_blank" rel="noopener" href="${waUrl('Hola! Quería consultar por financiación.')}">Consultar financiación</a>
+      </div>
+      <div class="rows">
+        <div><span>Plazos</span><b>24 · 36 · 48 meses</b></div>
+        <div><span>Financiamos hasta</span><b>70 % del valor</b></div>
+        ${desde ? `<div><span>Cuotas desde</span><b>${money(desde)}</b></div>` : ''}
+        <div><span>Requisitos</span><b>DNI y comprobante de ingresos</b></div>
+      </div>
+    </div>
+  </section>`;
+}
+function venderSection() {
+  return `<section class="block" id="vender">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">Vender mi auto</div><h2>Lo vendemos por vos</h2>
+        <p class="lead">Con nuestra consignación dejás tu vehículo en el lote: lo publicamos, atendemos las consultas y cerramos la operación. Vos sólo esperás la mejor oferta.</p>
+        <a class="btn btn-red" target="_blank" rel="noopener" href="${waUrl('Hola! Quiero pedir una tasación de mi auto.')}">Pedir una tasación</a>
+      </div>
+      <div class="steps">
+        <div><p>Nos contás qué auto querés vender y su estado.</p></div>
+        <div><p>Lo tasamos con valores reales de mercado.</p></div>
+        <div><p>Lo mostramos en el lote y en nuestras redes.</p></div>
+        <div><p>Cobrás la venta sin ocuparte de la transferencia.</p></div>
+      </div>
+    </div>
+  </section>`;
+}
+function contactoSection() {
+  return `<section class="block" id="contacto">
+    <div class="wrap">
+      <div class="head-row"><div><div class="eyebrow">Contacto</div><h2>Te esperamos</h2></div><a class="btn btn-red" target="_blank" rel="noopener" href="${waUrl('Hola! Quería hacer una consulta.')}">Escribinos por WhatsApp</a></div>
+      <div class="contact-grid">
+        <div><h3>Teléfonos</h3>${SITE.telefonos.map(t => `<p><a href="tel:+549${t.replace(/\D/g, '')}">${esc(t)}</a></p>`).join('')}</div>
+        <div><h3>Ubicación</h3><p>${esc(SITE.direccion)}</p><p><a href="${SITE.mapa}" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+        <div><h3>Horarios y redes</h3><p>Lunes a viernes de 9:30 a 18 h</p><p>Sábados de 10 a 13 h</p><p><a href="${SITE.instagram}" target="_blank" rel="noopener">@talar.automoviles</a></p></div>
+      </div>
+    </div>
+  </section>`;
+}
+
+/* catálogo */
+let CF = { q: '', marca: '', comb: '', caja: '', max: '', orden: 'recientes' };
+function viewCatalog() {
+  const brands = [...new Set(STOCK.map(c => c.brand))].sort();
+  return `<div class="wrap">
+    <div class="page-head"><div class="eyebrow">Stock disponible</div><h1>Catálogo</h1></div>
+    <div class="filters" id="filters">
+      <input name="q" placeholder="Buscar marca, modelo o versión" value="${esc(CF.q)}" aria-label="Buscar">
+      <select name="marca" aria-label="Marca"><option value="">Todas las marcas</option>${brands.map(b => `<option ${b === CF.marca ? 'selected' : ''}>${esc(b)}</option>`).join('')}</select>
+      <select name="comb" aria-label="Combustible">${['', 'Nafta', 'Diésel', 'Nafta/GNC'].map(v => `<option value="${v}" ${v === CF.comb ? 'selected' : ''}>${v || 'Combustible'}</option>`).join('')}</select>
+      <select name="max" aria-label="Precio máximo">${[['', 'Sin límite'], ['12000000', 'Hasta $ 12.000.000'], ['18000000', 'Hasta $ 18.000.000'], ['25000000', 'Hasta $ 25.000.000'], ['35000000', 'Hasta $ 35.000.000']].map(([v, t]) => `<option value="${v}" ${v === CF.max ? 'selected' : ''}>${t}</option>`).join('')}</select>
+      <select name="orden" aria-label="Ordenar">${[['recientes', 'Más recientes'], ['menor', 'Menor precio'], ['mayor', 'Mayor precio'], ['anio', 'Año más nuevo'], ['km', 'Menos kilómetros'], ['entrega', 'Menor entrega']].map(([v, t]) => `<option value="${v}" ${v === CF.orden ? 'selected' : ''}>${t}</option>`).join('')}</select>
+    </div>
+    <p class="count" id="count"></p>
+    <div id="results">${statusBlock()}</div>
+    <div style="height:60px"></div>
+  </div>`;
+}
+function renderResults() {
+  const box = $('#results'); if (!box || !loaded || loadErr) return;
+  const q = norm(CF.q).split(/\s+/).filter(Boolean), max = +CF.max || Infinity;
+  let list = STOCK.filter(c => {
+    const t = norm(`${c.brand} ${c.model} ${c.version} ${c.color} ${c.year}`);
+    return q.every(w => t.includes(w)) && (!CF.marca || c.brand === CF.marca) && (!CF.comb || c.fuel === CF.comb) && (c.currency !== 'ARS' || +c.price <= max);
+  });
+  const ent = c => { const f = finCalc(c); return f ? f.entrega : Infinity; };
+  const sorters = { recientes: (a, b) => new Date(b.created_at) - new Date(a.created_at), menor: (a, b) => a.price - b.price, mayor: (a, b) => b.price - a.price, anio: (a, b) => b.year - a.year, km: (a, b) => a.km - b.km, entrega: (a, b) => ent(a) - ent(b) };
+  list.sort(sorters[CF.orden] || sorters.recientes);
+  $('#count').textContent = `${list.length} ${list.length === 1 ? 'unidad' : 'unidades'}`;
+  box.innerHTML = list.length ? `<div class="grid">${list.map(card).join('')}</div>` : '<div class="empty">No encontramos autos con esos filtros. Probá con otros o escribinos: seguro te conseguimos uno.</div>';
+}
+
+/* ficha */
+function viewCar(id) {
+  if (!loaded) return `<div class="wrap" style="padding:60px 24px">${statusBlock()}</div>`;
+  const c = STOCK.find(x => x.id === id);
+  if (!c) return `<div class="wrap" style="padding:80px 24px"><div class="empty">Este auto ya no está disponible. <a href="#/catalogo">Ver el catálogo</a></div></div>`;
+  const f = finCalc(c), photos = c.photos || [];
+  const msg = `Hola! Me interesa el ${c.brand} ${c.model} ${c.version || ''} ${c.year} (${money(c.price, c.currency)}) que vi en la web. ¿Sigue disponible?`.replace(/\s+/g, ' ');
+  document.title = `${c.brand} ${c.model} ${c.year} | Talar Automóviles`;
+  return `<div class="wrap">
+    <a class="back" href="#/catalogo">← Volver al catálogo</a>
+    <div class="det">
+      <div class="gal" id="gal" data-i="0">
+        <div class="main">${photos.length ? `<img id="galImg" src="${esc(photo(photos[0]))}" alt="${esc(c.brand + ' ' + c.model)}">` : '<div class="car"><div class="ph"><div class="none">FOTO PRÓXIMAMENTE</div></div></div>'}
+          ${photos.length > 1 ? '<button class="nav prev" aria-label="Foto anterior" data-step="-1">‹</button><button class="nav next" aria-label="Foto siguiente" data-step="1">›</button>' : ''}
+          ${c.status === 'Reservado' ? '<span class="badge res">Señado</span>' : ''}</div>
+        ${photos.length > 1 ? `<div class="thumbs">${photos.map((p, i) => `<button data-i="${i}" class="${i ? '' : 'on'}" aria-label="Foto ${i + 1}"><img loading="lazy" src="${esc(photo(p))}" alt=""></button>`).join('')}</div>` : ''}
+      </div>
+      <div class="info">
+        <div class="eyebrow">${esc(c.brand)}</div>
+        <h1>${esc(c.model)}</h1>
+        <div class="ver">${esc(c.version || '')}</div>
+        <div class="bigprice">${money(c.price, c.currency)}</div>
+        <div class="spec">
+          <div><span>Año</span>${esc(c.year)}</div><div><span>Kilómetros</span>${kmf(c.km)}</div>
+          <div><span>Combustible</span>${esc(c.fuel || '—')}</div><div><span>Transmisión</span>${esc(c.gearbox || '—')}</div>
+          ${c.color ? `<div><span>Color</span>${esc(c.color)}</div>` : ''}<div><span>Estado</span>${c.status === 'Reservado' ? 'Señado' : 'Disponible'}</div>
+        </div>
+        ${f ? `<div class="finbox">
+          <div class="ent"><span>Entrega desde</span><b>${money(f.entrega)}</b></div>
+          ${[24, 36, 48].filter(n => f.cuotas[n]).map(n => `<div class="q"><span>${n} cuotas fijas de</span><b>${money(f.cuotas[n])}</b></div>`).join('')}
+          <small>Financiamos ${money(f.monto)}. Cuotas aproximadas con tasa fija al ${finDate()}, sujetas a aprobación crediticia.</small>
+        </div>` : ''}
+        ${c.notes && !/^Dominio /.test(c.notes) ? `<p class="notes">${esc(c.notes)}</p>` : ''}
+        <div class="cta-row">
+          <a class="btn btn-red" target="_blank" rel="noopener" href="${waUrl(msg)}">Consultar por WhatsApp</a>
+          <a class="btn btn-line" target="_blank" rel="noopener" href="${waUrl(`Hola! Quiero ofrecer mi usado como parte de pago del ${c.brand} ${c.model} ${c.year}.`)}">Entregar mi usado</a>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ============ ROUTER ============ */
+function route() {
+  const h = location.hash.replace(/^#/, '') || '/';
+  const view = $('#view');
+  document.title = 'Talar Automóviles | Autos usados en Mendiolaza, Córdoba';
+  document.querySelectorAll('nav.menu a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
+  $('#menu').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
+  let scrollTo = null;
+  if (h.startsWith('/auto/')) view.innerHTML = viewCar(h.slice(6));
+  else if (h.startsWith('/catalogo')) { view.innerHTML = viewCatalog(); renderResults(); }
+  else { view.innerHTML = viewHome(); if (['/financiacion', '/vender', '/contacto'].includes(h)) scrollTo = h.slice(1); }
+  if (scrollTo) { const el = document.getElementById(scrollTo); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0);
+  wire();
+}
+function wire() {
+  document.querySelectorAll('.wa-link').forEach(a => a.href = waUrl(a.dataset.msg || 'Hola!'));
+  const qf = $('#qform');
+  if (qf) qf.addEventListener('submit', e => { e.preventDefault(); const d = new FormData(qf); CF = { ...CF, q: d.get('q') || '', marca: d.get('marca') || '', comb: d.get('comb') || '', max: d.get('max') || '' }; location.hash = '#/catalogo'; });
+  const fl = $('#filters');
+  if (fl) fl.addEventListener('input', () => { const d = new FormData(); fl.querySelectorAll('input,select').forEach(el => { CF[el.name] = el.value; }); renderResults(); });
+  const gal = $('#gal');
+  if (gal) {
+    const imgs = [...gal.querySelectorAll('.thumbs img')].map(i => i.src);
+    const set = i => { const n = imgs.length; if (!n) return; i = (i + n) % n; gal.dataset.i = i; $('#galImg').src = imgs[i]; gal.querySelectorAll('.thumbs button').forEach((b, k) => b.classList.toggle('on', k === i)); };
+    gal.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => set(+b.dataset.i)));
+    gal.querySelectorAll('.nav').forEach(b => b.addEventListener('click', () => set(+gal.dataset.i + +b.dataset.step)));
+    let x0 = null; const m = gal.querySelector('.main');
+    m.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    m.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) set(+gal.dataset.i + (dx < 0 ? 1 : -1)); x0 = null; });
+  }
+}
+$('#burger').addEventListener('click', () => { const m = $('#menu'); m.classList.toggle('open'); $('#burger').setAttribute('aria-expanded', m.classList.contains('open')); });
+window.addEventListener('hashchange', route);
+$('#year').textContent = new Date().getFullYear();
+route(); load();
+</script>
+</body>
+</html>
