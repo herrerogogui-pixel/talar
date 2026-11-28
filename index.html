@@ -266,7 +266,7 @@ function card(c) {
     <div class="bd">
       <div class="brand">${esc(c.brand)}</div>
       <h3>${esc(c.model)} ${esc(c.version || '')}</h3>
-      <div class="specs"><span>${esc(c.year)}</span><span>${kmf(c.km)} km</span><span>${esc(c.fuel || '')}</span><span>${gearShort(c.gearbox)}</span></div>
+      <div class="specs"><span>${esc(c.year)}</span>${+c.km > 0 ? `<span>${kmf(c.km)} km</span>` : ''}<span>${esc(c.fuel || '')}</span><span>${gearShort(c.gearbox)}</span></div>
       <div class="price">${money(c.price, c.currency)}</div>
       ${f ? `<div class="fin">Entrega <b>${money(f.entrega)}</b>${n ? ` · ${n} cuotas de <b>${money(f.cuotas[n])}</b>` : ''}</div>` : ''}
     </div></a>`;
@@ -411,7 +411,7 @@ function renderResults() {
     return q.every(w => t.includes(w)) && (!CF.marca || c.brand === CF.marca) && (!CF.comb || c.fuel === CF.comb) && (c.currency !== 'ARS' || +c.price <= max);
   });
   const ent = c => { const f = finCalc(c); return f ? f.entrega : Infinity; };
-  const sorters = { recientes: (a, b) => new Date(b.created_at) - new Date(a.created_at), menor: (a, b) => a.price - b.price, mayor: (a, b) => b.price - a.price, anio: (a, b) => b.year - a.year, km: (a, b) => a.km - b.km, entrega: (a, b) => ent(a) - ent(b) };
+  const sorters = { recientes: (a, b) => new Date(b.created_at) - new Date(a.created_at), menor: (a, b) => a.price - b.price, mayor: (a, b) => b.price - a.price, anio: (a, b) => b.year - a.year, km: (a, b) => (+a.km || Infinity) - (+b.km || Infinity), entrega: (a, b) => ent(a) - ent(b) };
   list.sort(sorters[CF.orden] || sorters.recientes);
   $('#count').textContent = `${list.length} ${list.length === 1 ? 'unidad' : 'unidades'}`;
   box.innerHTML = list.length ? `<div class="grid">${list.map(card).join('')}</div>` : '<div class="empty">No encontramos autos con esos filtros. Probá con otros o escribinos: seguro te conseguimos uno.</div>';
@@ -440,7 +440,7 @@ function viewCar(id) {
         <div class="ver">${esc(c.version || '')}</div>
         <div class="bigprice">${money(c.price, c.currency)}</div>
         <div class="spec">
-          <div><span>Año</span>${esc(c.year)}</div><div><span>Kilómetros</span>${kmf(c.km)}</div>
+          <div><span>Año</span>${esc(c.year)}</div><div><span>Kilómetros</span>${+c.km > 0 ? kmf(c.km) : 'Consultar'}</div>
           <div><span>Combustible</span>${esc(c.fuel || '—')}</div><div><span>Transmisión</span>${esc(c.gearbox || '—')}</div>
           ${c.color ? `<div><span>Color</span>${esc(c.color)}</div>` : ''}<div><span>Estado</span>${c.status === 'Reservado' ? 'Señado' : 'Disponible'}</div>
         </div>
